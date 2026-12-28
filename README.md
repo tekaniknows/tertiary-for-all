@@ -30,20 +30,23 @@ The platform provides a centralised environment for managing applications, suppo
 
 ## Platform Screenshots
 
+## Platform Screenshots
+
 ### Homepage
-![TFA Homepage](screenshots/01-homepage.webp)
+![TFA Homepage](01-homepage.webp)
 
 ### Application Progress
-![Application Progress](screenshots/02-application-progress.png)
+![Application Progress](02-application-progress.png)
 
 ### Institution Selection
-![Institution Selection](screenshots/03-institution-selection.png)
+![Institution Selection](03-institution-selection.png)
 
 ### Study Choices
-![Study Choices](screenshots/04-study-choices.png)
+![Study Choices](04-study-choices.png)
 
 ### Application Review
-![Application Review](screenshots/05-application-review.png)
+![Application Review](05-application-review.png)
+
 
 
 ## Technology Stack
