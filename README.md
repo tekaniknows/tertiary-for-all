@@ -27,6 +27,25 @@ The platform provides a centralised environment for managing applications, suppo
 - Admission outcome tracking
 - Responsive mobile and desktop interfaces
 
+
+## Platform Screenshots
+
+### Homepage
+![TFA Homepage](screenshots/01-homepage.webp)
+
+### Application Progress
+![Application Progress](screenshots/02-application-progress.png)
+
+### Institution Selection
+![Institution Selection](screenshots/03-institution-selection.png)
+
+### Study Choices
+![Study Choices](screenshots/04-study-choices.png)
+
+### Application Review
+![Application Review](screenshots/05-application-review.png)
+
+
 ## Technology Stack
 
 | Technology | Purpose |
